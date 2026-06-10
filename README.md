@@ -1,6 +1,7 @@
 ## Jon Cihlar (SEE-lar)
+<img src="cihlar_jon.png" alt="Jon Cihlar" width="256" align="right">
 
-Jon Cihlar has more than 10 years of experience teaching computer science at the high school and college levels. Before entering education, he worked as a full-stack web developer and managed a small team of developers for several years. In 2026, Jon launched the Cybersecurity and Creative Computing pathways at [Apex](https://apex.bvsd.org) in the [Boulder Valley School District](https://bvsd.org).
+Jon Cihlar has more than 10 years of experience teaching computer science at the high school and college levels. Before entering education, he worked as a full-stack web developer and managed a small team of developers for several years. In 2026, Jon launched the Cybersecurity and Creative Computing pathways at [Apex](https://apex.bvsd.org) in the [Boulder Valley School District](https://bvsd.org)
 
 Jon is credentialed as a concurrent enrollment instructor through [Front Range Community College](https://frcc.edu). He participated in the [National Cybersecurity Teaching Academy](https://teachcyber.org/ncta/), completing a graduate certificate in teaching cybersecurity in 2026. He also completed CU Denver’s certificate in Data Science and provides curricular support for Boulder Valley students pursuing the certificate. In 2024, he received Impact on Education’s Impact Award for making an extraordinary impact on student learning.
 

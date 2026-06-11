@@ -7,4 +7,4 @@ Jon is credentialed as a concurrent enrollment instructor through [Front Range C
 
 Jon has been involved with College Board’s Career Kickstart Cybersecurity program since the course was first taught during the 2023–2024 school year. He facilitated at the 2024 Summer Institute, training teachers to implement the Career Kickstart philosophy, and now serves as a contract Professional Learning Lead, coaching other facilitators. He has also contributed to the assessment item-writing team, preparing questions for the end-of-course assessment.
 
-Jon holds a master’s degree in Linguistics, with a focus in Computational Linguistics, from the [University of Chicago](https://uchicago.edu). He also holds bachelor’s degrees in Technical Communication and Spanish and Portuguese from the [University of Minnesota Twin Cities](https://umn.edu).
+Jon holds a master’s degree in Linguistics from the [University of Chicago](https://uchicago.edu). He also holds bachelor’s degrees in Technical Communication and Spanish and Portuguese from the [University of Minnesota Twin Cities](https://umn.edu).
